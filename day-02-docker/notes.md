@@ -133,6 +133,12 @@ Use version tags instead of latest.
 
 Learn how containers use Linux namespaces and cgroups for isolation.
 
+Link image - https://hub.docker.com/r/musadikhustle16/test-repo
+
+Try it:
+
+docker pull musadikhustle16/test-repo:latest and docker run -d -p 3000:3000 musadikhustle16/test-repo:latest
+
 Self-check questions
 What is the difference between an image and a container?
 
