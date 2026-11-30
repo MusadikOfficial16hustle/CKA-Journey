@@ -58,7 +58,7 @@ Git and GitHub for version control
 
 How to use this repo
 bash
-git clone https://github.com/<your-username>/cka-journey.git
+git clone https://github.com/MusadikOfficialhustle16/cka-journey.git
 cd cka-journey
 Open any day folder, read notes.md first, then try the commands and manifests yourself. Doing the exercises is where the learning happens.
 
