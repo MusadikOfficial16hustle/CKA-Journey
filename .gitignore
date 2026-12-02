@@ -5,3 +5,4 @@ node_modules/
 *.pem
 *token*
 .DS_Store
+*:Zone.Identifier
